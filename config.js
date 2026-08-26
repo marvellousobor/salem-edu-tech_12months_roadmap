@@ -13,7 +13,7 @@
 // ============================================================
 
 const CONFIG = {
-  GROQ_API_KEY: "",
+  GROQ_API_KEY: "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",
   GROQ_MODEL: "llama-3.3-70b-versatile",
   GROQ_ENDPOINT: "https://api.groq.com/openai/v1/chat/completions",
 };
